@@ -52,9 +52,7 @@ Snow respects the OS "reduce motion" setting, pauses in hidden tabs, and everyth
 Managed Chromebooks often block these. If they work for you:
 
 - **Tampermonkey / Violentmonkey:** create a new script, paste `dist/christmas.user.js`.
-- **Unpacked extension:** `chrome://extensions` → Developer mode → **Load unpacked** → choose `dist/extension/`.
 
-Both are pre-set to match `https://vbcs-prod.carliatp.carvana.net/ic/builder/rt/partsportal/*`.
 Check Carvana's policy on extensions/userscripts for work apps before installing one on a managed machine.
 
 ---
