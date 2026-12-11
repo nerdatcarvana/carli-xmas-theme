@@ -1,6 +1,6 @@
-# Carli Parts Portal – Christmas Theme
+# Carli – Christmas Theme
 
-A client-side Christmas theme for the Parts Portal (Carli). It runs only in **your** browser,
+A client-side Christmas theme for the Carli. It runs only in **your** browser,
 changes nothing for anyone else, and makes no network calls.
 
 **What you get:** dark (default) or light Christmas colours, falling snow, twinkling lights hanging off the header,
